@@ -1,1 +1,3 @@
 text dnevnika
+obnovlenie
+obnovlenie1
